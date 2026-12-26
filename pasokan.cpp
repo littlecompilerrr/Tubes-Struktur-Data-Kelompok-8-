@@ -199,7 +199,7 @@ void showBarangBesertaSupplier(ListBarang LB, ListPasokan LP) {
     }
 }
 
-// Spesifikasi t (Valerie)
+// Spesifikasi t (Bersama)
 void gantiBarangDariSupplier(ListPasokan &LP, ListBarang LB, string idSup, string kodeBrgLama, string kodeBrgBaru, infotypePasokan infoBaru) {
     adrPasokan R = findPasokan(LP, idSup, kodeBrgLama);
     adrBarang CBaru = findBarang(LB, kodeBrgBaru);
